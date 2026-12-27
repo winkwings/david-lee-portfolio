@@ -13,8 +13,6 @@ Open `index.html` in a browser to preview the site. If your browser restricts lo
 {
   group: "sound",
   title: "Forest Ambience",
-  subtitle: "Personal project",
-  kind: "Sound design",
   image: "forest.jpg",
   excerpt: "Environmental sound design",
   role: "Sound designer",
@@ -44,7 +42,8 @@ Open `index.html` in a browser to preview the site. If your browser restricts lo
   },
   ```
 - For more audio, repeat the object inside `tracks`. Add `image: "scene.jpg"` inside a track to display a still above the player. See MRP Final.
-- Add `postTitle` for a longer title inside the dialog. Otherwise it uses the card title.
+- The card and dialog use the same `title`. Put the original post excerpt in `excerpt`, the complete “What I did” text in `description` and the exact video attribution in `credit`. The site supplies the labels automatically.
+- A category appears once it has a work. For example, adding the sample above makes the Sound design filter visible.
 - Keep the quotation marks around text. Write a quotation inside a string as `\"` using a straight double quote, or use curly quotes directly. If the gallery disappears, check for missing commas, quotes or brackets. You can run `node --check works.js` if Node is installed.
 
 ## Hosting and maintenance

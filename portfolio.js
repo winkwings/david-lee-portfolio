@@ -8,6 +8,14 @@ function el(tag, cls, txt) {
   if (txt !== undefined) n.textContent = txt;
   return n;
 }
+const filters = document.querySelectorAll(".filter");
+const categories = new Map();
+for (const filter of filters) {
+  const group = filter.dataset.filter;
+  if (group === "all") continue;
+  categories.set(group, filter.textContent.trim());
+  filter.hidden = !projects.some((project) => project.group === group);
+}
 projects.forEach((p) => {
   const b = el("button", "project");
   b.type = "button";
@@ -22,8 +30,7 @@ projects.forEach((p) => {
   im.addEventListener("error", () => im.remove());
   cover.append(im);
   const copy = el("span", "project-copy");
-  const k = el("span", "kicker");
-  k.append(el("span", "", p.subtitle), el("span", "", p.kind));
+  const k = el("span", "kicker", categories.get(p.group));
   const title = el("h3", "", p.title),
     desc = el("p", "", p.excerpt);
   const cta = el("span", "view");
@@ -43,9 +50,8 @@ function paragraph(label, value) {
 }
 function openProject(p) {
   document.getElementById("detail-image").src = images + p.image;
-  document.getElementById("detail-meta").textContent =
-    p.subtitle + " · " + p.kind;
-  document.getElementById("detail-title").textContent = p.postTitle || p.title;
+  document.getElementById("detail-meta").textContent = categories.get(p.group);
+  document.getElementById("detail-title").textContent = p.title;
   post.replaceChildren();
   paragraph("Role", p.role);
   paragraph("Tools", p.tools);
@@ -91,19 +97,15 @@ detail.querySelector(".close").addEventListener("click", () => detail.close());
 detail.addEventListener("click", (e) => {
   if (e.target === detail) detail.close();
 });
-document.querySelectorAll(".filter").forEach((f) =>
+filters.forEach((f) =>
   f.addEventListener("click", () => {
     const selected = f.dataset.filter;
-    document
-      .querySelectorAll(".filter")
-      .forEach((x) => x.setAttribute("aria-pressed", String(x === f)));
+    filters.forEach((x) => x.setAttribute("aria-pressed", String(x === f)));
     document
       .querySelectorAll(".project")
       .forEach(
         (c) => (c.hidden = selected !== "all" && c.dataset.group !== selected),
       );
-    document.getElementById("empty").hidden =
-      selected !== "sound" || projects.some((p) => p.group === "sound");
   }),
 );
 const menu = document.querySelector(".menu"),

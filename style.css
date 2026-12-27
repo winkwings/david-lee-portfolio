@@ -396,10 +396,6 @@ h3 {
   color: var(--accent);
   text-transform: uppercase;
 }
-.kicker span + span:before {
-  content: "·";
-  margin-right: 8px;
-}
 .project:first-child h3 {
   font:
     400 clamp(35px, 4vw, 58px)/1 Georgia,
@@ -431,16 +427,6 @@ h3 {
 .project:hover .circle-arrow {
   background: var(--accent);
   color: var(--base);
-}
-.empty {
-  border: 1px solid var(--line);
-  padding: 40px;
-  border-radius: 6px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-.empty[hidden] {
-  display: none;
 }
 .services {
   border-block: 1px solid var(--line);
@@ -474,12 +460,6 @@ h3 {
   color: var(--accent);
   font-size: 31px;
   font-family: Georgia, serif;
-}
-.service-note {
-  margin-top: 33px;
-  font-size: 12px;
-  color: var(--muted);
-  line-height: 1.6;
 }
 .about-grid {
   display: grid;
