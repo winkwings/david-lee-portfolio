@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#181b1b" />
+    <meta
+      name="description"
+      content="David Lee — game composer, sound designer and audio engineer based in Toronto. Explore selected scores and audio work."
+    />
+    <title>David Lee — Composer & Sound Designer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="shell">
+        <a class="brand" href="#main"
+          ><span class="mark" aria-hidden="true">DL</span> David Lee</a
+        ><button
+          class="menu"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#work">Work</a><a href="#services">Audio services</a
+          ><a href="#about">About</a
+          ><a class="contact" href="#contact">Get in touch ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="shell">
+          <div class="eyebrow">Game audio · Toronto, Canada</div>
+          <h1>David Lee<span style="color: var(--warm)">.</span></h1>
+          <p class="role">Composer &amp; Sound Designer</p>
+          <p>
+            Original scores, immersive soundscapes and audio that bring game
+            worlds to life.
+          </p>
+          <div class="actions">
+            <a class="cta" href="#work"
+              >Explore my work <span aria-hidden="true">↘</span></a
+            ><a class="cta secondary" href="#contact"
+              >Let's collaborate <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>Scroll to discover ↓</span
+          ><span>Original music for imagined worlds</span
+          ><button class="motion" id="motion" aria-pressed="false">
+            Ⅱ Pause motion
+          </button>
+        </div>
+      </section>
+      <section id="work" class="work shell">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Portfolio</div>
+            <h2>Selected work</h2>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-label="Filter portfolio">
+          <button class="filter" data-filter="all" aria-pressed="true">
+            All work</button
+          ><button class="filter" data-filter="game" aria-pressed="false">
+            Game music</button
+          ><button class="filter" data-filter="film" aria-pressed="false">
+            Music to picture</button
+          ><button class="filter" data-filter="sound" aria-pressed="false">
+            Sound design
+          </button>
+        </div>
+        <div class="gallery" id="gallery"></div>
+        <div class="empty" id="empty" hidden>
+          <h3>Sound design</h3>
+          <p>
+            Dedicated sound-design examples have not yet been added to this
+            portfolio. For sound-design or implementation inquiries, please
+            contact David.
+          </p>
+          <a class="cta secondary" href="#contact">Contact David ↗</a>
+        </div>
+      </section>
+      <section class="services" id="services">
+        <div class="shell">
+          <div class="eyebrow">What I do</div>
+          <h2>Audio for interactive worlds.</h2>
+          <div class="service-grid">
+            <article class="service">
+              <div class="service-icon" aria-hidden="true">♫</div>
+              <h3>Music composition</h3>
+              <p>
+                Original music for games and visual storytelling, from ambient
+                exploration and title themes to orchestral battle scores.
+              </p>
+            </article>
+            <article class="service">
+              <div class="service-icon" aria-hidden="true">≋</div>
+              <h3>Sound design</h3>
+              <p>
+                Foley, UI, creature and environmental sounds, designed to
+                support gameplay and atmosphere.
+              </p>
+            </article>
+            <article class="service">
+              <div class="service-icon" aria-hidden="true">⋈</div>
+              <h3>Audio implementation</h3>
+              <p>
+                Audio integration for interactive experiences using middleware
+                such as FMOD Studio and Wwise.
+              </p>
+            </article>
+          </div>
+          <p class="service-note">
+            For examples of original music, explore the selected projects above.
+            Sound-design and implementation inquiries are welcome.
+          </p>
+        </div>
+      </section>
+      <section class="about shell" id="about">
+        <div class="about-grid">
+          <img
+            class="portrait"
+            src="assets/images/dlpolo.jpeg"
+            alt="David Lee"
+            loading="lazy"
+            onerror="this.hidden = true"
+          />
+          <div>
+            <div class="eyebrow">About David</div>
+            <h2>In service of the story.</h2>
+            <p>
+              Hi, I'm David, an audio engineer who designs sound and composes
+              music for games.
+            </p>
+            <p>
+              I'm passionate about building audio that supports gameplay and
+              storytelling, from punchy UI sounds to full musical scores.
+            </p>
+            <h3>What I do</h3>
+            <ul>
+              <li>Original music composition</li>
+              <li>Sound design and SFX creation</li>
+              <li>Mixing and mastering</li>
+              <li>Audio implementation (FMOD Studio, Wwise)</li>
+            </ul>
+            <h3>Tools I use</h3>
+            <p>
+              DAW: (e.g. Logic Pro X, Pro Tools, Reaper, Dorico)<br />Middleware:
+              (e.g. FMOD, Wwise)
+            </p>
+            <div class="tools" aria-label="Audio tools">
+              <span>Logic Pro X</span><span>FMOD Studio</span><span>Wwise</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <div class="shell">
+          <div class="eyebrow">Contact</div>
+          <h2>Let's build a world<br />worth listening to.</h2>
+          <p>I'm open to freelance projects, collaborations and game jams.</p>
+          <a class="cta" href="mailto:david.lee133@hotmail.com"
+            >david.lee133@hotmail.com <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="shell footer">
+      <span>© <span id="year">2026</span> David Lee</span
+      ><a href="#main">Back to top ↑</a>
+    </footer>
+    <dialog id="detail" aria-labelledby="detail-title">
+      <button class="close" aria-label="Close project">×</button
+      ><img class="dialog-img" id="detail-image" alt="" />
+      <div class="dialog-inner">
+        <div class="kicker" id="detail-meta"></div>
+        <h2 id="detail-title"></h2>
+        <div id="post"></div>
+      </div>
+    </dialog>
+    <script src="works.js"></script>
+    <script src="portfolio.js"></script>
+  </body>
+</html>
